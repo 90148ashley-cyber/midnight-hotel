@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>午夜旅館：消失的第零號房</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="world" aria-label="3D 旅館"></div><div id="labels"></div>
+<header id="hud" hidden>
+  <div class="map card"><div class="maphead"><span id="floorName">1F 大廳</span><button id="mapBtn" title="地圖">⌖</button></div><canvas id="mini" width="220" height="144"></canvas><small>● 你　◆ 任務　✦ NPC</small></div>
+  <div class="timer card"><small>距離逃出剩餘</small><strong id="time">15:00</strong><span id="readtime"></span><div class="timerbar"><i id="timebar"></i></div></div>
+  <div class="objective card"><small>偵探任務</small><b id="task"></b><div class="stats"><span id="score">0 分</span><span id="coins">◈ 0</span><span id="gems">◇ 0/3</span></div></div>
+</header>
+<div id="direction" hidden></div>
+<div id="prompt" hidden></div>
+<div id="toast" aria-live="polite"></div>
+<div id="burst"></div>
+<div id="bottom" hidden><div class="leftTools"><button id="hintBtn" title="華生 H">🐾 <span>華生 H</span></button><button id="journalBtn" title="偵探筆記 J">▤ <span>筆記 J</span></button></div><div class="rightTools"><button id="bagBtn" title="背包 B">▣ <span>背包 B</span><b id="bagCount">0</b></button><button id="pauseBtn" title="設定 Esc">⚙ <span>設定</span></button></div></div>
+<div id="touch" hidden><div id="joystick"><div id="stick"></div></div><div class="touchRight"><button id="runBtn">跑</button><button id="actBtn">互動</button><button id="camBtn">視角</button></div></div>
+<div id="overlay" class="overlay"><section id="panel" class="panel"></section></div>
+<div id="flash"></div><input id="importFile" type="file" accept=".json" hidden>
+<script type="module" src="main.js"></script></body></html>
